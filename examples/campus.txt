@@ -1,0 +1,9 @@
+# from to weight  (minutes between places, made up)
+A B 4
+A D 2
+B C 3
+B E 1
+D E 5
+E F 2
+C F 6
+D F 9
